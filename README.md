@@ -8,7 +8,7 @@ A small browser-based chatbot interface built with HTML, CSS, and JavaScript. It
 - Scripted responses and suggested follow-up questions
 - Optional speech-to-text input using the browser's Web Speech API when supported
 
-## Run locally
+## Run Locally
 
 1. Clone the repository:
    ```bash
